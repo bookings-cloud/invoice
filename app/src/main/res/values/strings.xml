@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Tax Invoice</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    <string name="title_new_invoice">New Tax Invoice</string>
+    <string name="title_edit_invoice">Edit Invoice</string>
+    <string name="title_pdf_preview">A4 Tax Invoice Preview</string>
+    <string name="title_history">Invoice History</string>
+    <string name="title_settings">Company Settings</string>
+    <string name="action_generate_pdf">Generate PDF Invoice</string>
+    <string name="action_share_pdf">Share PDF</string>
+    <string name="action_print">Print</string>
+    <string name="action_save_history">Save to History</string>
+    <string name="action_saved">Saved</string>
+    <string name="action_add_item">+ Add Item</string>
+</resources>

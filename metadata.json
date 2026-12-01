@@ -1,0 +1,6 @@
+{
+  "name": "Tax Invoice",
+  "description": "Offline UAE Tally-style Tax Invoice & A4 PDF Billing Generator",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
